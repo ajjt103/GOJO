@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DG SCOR Association</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #000000, #1a1a1a);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #000, #222);
+}
+
+header h1 {
+    font-size: 50px;
+    letter-spacing: 3px;
+    color: #00d4ff;
+}
+
+header p {
+    max-width: 800px;
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* SECTION */
+section {
+    padding: 70px 20px;
+}
+
+/* STRATEGY */
+.strategy {
+    max-width: 800px;
+    margin: auto;
+}
+
+.strategy h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #00d4ff;
+}
+
+.strategy ul {
+    list-style: none;
+}
+
+.strategy li {
+    background: #111;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.strategy li:hover {
+    background: #00d4ff;
+    color: black;
+}
+
+/* FOUNDERS */
+.founders {
+    text-align: center;
+}
+
+.founders h2 {
+    margin-bottom: 40px;
+    color: #00d4ff;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    width: 260px;
+    transition: 0.4s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #00d4ff;
+}
+
+/* IMAGE ABOVE NAME */
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: #777;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>DG SCOR</h1>
+    <p>
+        (DIABETES GASTROENTEROLOGY GYNECOLOGY SURGERY CARDIOLOGY OBESITY RENAL)
+        <br><br>
+        METABOLIC ASSOCIATION
+    </p>
+</header>
+
+<!-- STRATEGY -->
+<section class="strategy">
+    <h2>Long Term Strategy</h2>
+    <ul>
+        <li>Public Awareness On Diabetes Prevention</li>
+        <li>Obesity Reduction Programs</li>
+        <li>Free Screening Camps</li>
+        <li>Lifestyle Modification Education</li>
+        <li>School-Based Health Programs</li>
+        <li>Rural Outreach</li>
+        <li>Support Groups For Patients</li>
+        <li>Conduct Annual Flagship Conference</li>
+        <li>Publish Abstract Book With ISBN</li>
+        <li>Collaborate With Medical Colleges</li>
+        <li>Start Quarterly Academic Programs</li>
+        <li>Create Advisory Board With Reputed Doctors</li>
+    </ul>
+</section>
+
+<!-- FOUNDERS -->
+<section class="founders">
+    <h2>Founders</h2>
+
+    <div class="cards">
+
+        <!-- AJIT -->
+        <div class="card">
+            <img src="ajit.jpg" alt="Dr Ajit More">
+            <h3>Dr Ajit More</h3>
+            <p>Diabetologist & Obesity Consultant</p>
+        </div>
+
+        <!-- AKSHAY -->
+        <div class="card">
+            <img src="akshay.jpg" alt="Dr Akshay Dhaytadak">
+            <h3>Dr Akshay Dhaytadak</h3>
+            <p>Diabetologist & Obesity Consultant</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © DG SCOR Metabolic Association
+</footer>
+
+</body>
+</html>
